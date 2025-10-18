@@ -1,4 +1,4 @@
-package com.shagy.education.util;
+package com.turkmentranzit.demiryol.util;
 
 import org.springframework.web.multipart.MultipartFile;
 
